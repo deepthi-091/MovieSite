@@ -1,0 +1,25 @@
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.genreButton {
+  padding: 6px 12px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  font-size: 13px;
+  background-color: white;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.genreButton:hover {
+  background-color: #f0f0f0;
+}
+
+.active {
+  background-color: #0077ff;
+  color: white;
+  border-color: #0077ff;
+}

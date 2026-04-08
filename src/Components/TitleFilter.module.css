@@ -1,0 +1,12 @@
+.searchInput {
+  padding: 10px 12px;
+  width: 260px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.searchInput:focus {
+  outline: none;
+  border-color: #0077ff;
+}
