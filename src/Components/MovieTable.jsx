@@ -1,6 +1,7 @@
+import styles from "./MovieTable.module.css";
 export default function MovieTable({ movies }) {
   return (
-    <table border="1" cellPadding="10" width="100%">
+    <table className={styles.table}>
       <thead>
         <tr>
           <th>Thumbnail</th>

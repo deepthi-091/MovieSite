@@ -1,12 +1,14 @@
+import styles from "./TitleFilter.module.css";
+
 export default function TitleFilter({ value, onChange }) {
   return (
-    <div style={{ marginBottom: "15px" }}>
+    <div className={styles.container}>
       <input
         type="text"
+        className={styles.searchInput}
         placeholder="Search by title..."
         value={value}
         onChange={(e) => onChange(e.target.value)}
-        style={{ padding: "8px", width: "250px" }}
       />
     </div>
   );
